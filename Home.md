@@ -2,4 +2,4 @@ This is an attempt to create a decent implementation of the [tail command in *ni
 
 The aim of this project is to enable tailing files at the local file system, files on an FTP server, tables in a database, files in DropBox, etc. And of course, the tailed content should be be searchable!
 
-Feel free to contribute. We already have a console application that works but we really need a proper UI in WPF (or any other UI:s such as a web client pimped with [SignalR](http://signalr.net/)).
+Feel free to contribute. We already have a console application that works but we really need a proper UI in UWP (or any other UI:s such as a web client pimped with [SignalR](http://signalr.net/)).
